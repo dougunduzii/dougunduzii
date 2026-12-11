@@ -7,7 +7,7 @@
  <details>
    
  <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-473%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-477%20hrs%2048%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-236%20hrs%2059%20mins-blue?style=flat)
 
@@ -28,21 +28,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                91 commits          ██████░░░░░░░░░░░░░░░░░░░   23.27 % 
-🌆 Daytime                201 commits         █████████████░░░░░░░░░░░░   51.41 % 
-🌃 Evening                77 commits          █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
-🌙 Night                  22 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+🌞 Morning                91 commits          ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
+🌆 Daytime                201 commits         █████████████░░░░░░░░░░░░   51.28 % 
+🌃 Evening                78 commits          █████░░░░░░░░░░░░░░░░░░░░   19.90 % 
+🌙 Night                  22 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Tuesday                  49 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
-Wednesday                51 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-Thursday                 91 commits          ██████░░░░░░░░░░░░░░░░░░░   23.27 % 
-Friday                   61 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
-Saturday                 64 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
-Sunday                   40 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
+Monday                   35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
+Tuesday                  49 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Wednesday                51 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
+Thursday                 91 commits          ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
+Friday                   62 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
+Saturday                 64 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.33 % 
+Sunday                   40 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
 ```
 
 
@@ -50,19 +50,19 @@ Sunday                   40 commits          ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    34 hrs 2 mins       ███████████████░░░░░░░░░░   59.70 % 
-Python                   18 hrs 46 mins      ████████░░░░░░░░░░░░░░░░░   32.92 % 
-Markdown                 2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
-JSON                     22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
-HTML                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Other                    38 hrs 40 mins      ████████████████░░░░░░░░░   64.19 % 
+Python                   17 hrs 29 mins      ███████░░░░░░░░░░░░░░░░░░   29.02 % 
+Markdown                 2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
+JSON                     24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+TypeScript               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 46 mins (6.63%)
+⏱ AI Coding Time: 3 hrs 46 mins (6.28%)
 
-✍️ 317 lines written by AI, 1,080 lines written by hand (22.69% AI-written)
+✍️ 317 lines written by AI, 1,061 lines written by hand (23.0% AI-written)
 
 🔤 1,781,825 Input Tokens, 87,619 Output Tokens
 
@@ -75,10 +75,10 @@ Swe                      0 lines             ░░░░░░░░░░░�
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 22.69% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 23.0% of written lines came from AI
 📝 Concise Prompter — average 203 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 81.28% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 80.6% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -97,7 +97,7 @@ HTML                     1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dougunduzii/dougunduzii/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 14:13:29 UTC
+ Last Updated on 11/12/2026 14:48:08 UTC
 <!--END_SECTION:waka-->
 
 </details>
