@@ -7,7 +7,7 @@
  <details>
    
  <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-487%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-487%20hrs%2053%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-237%20hrs%2029%20mins-blue?style=flat)
 
@@ -28,21 +28,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                91 commits          ██████░░░░░░░░░░░░░░░░░░░   22.75 % 
-🌆 Daytime                204 commits         █████████████░░░░░░░░░░░░   51.00 % 
-🌃 Evening                82 commits          █████░░░░░░░░░░░░░░░░░░░░   20.50 % 
-🌙 Night                  23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+🌞 Morning                91 commits          ██████░░░░░░░░░░░░░░░░░░░   22.69 % 
+🌆 Daytime                205 commits         █████████████░░░░░░░░░░░░   51.12 % 
+🌃 Evening                82 commits          █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
+🌙 Night                  23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   36 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
-Tuesday                  49 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
-Wednesday                53 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
-Thursday                 92 commits          ██████░░░░░░░░░░░░░░░░░░░   23.00 % 
-Friday                   63 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
-Saturday                 66 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
-Sunday                   41 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
+Monday                   36 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
+Tuesday                  49 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+Wednesday                53 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+Thursday                 92 commits          ██████░░░░░░░░░░░░░░░░░░░   22.94 % 
+Friday                   63 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+Saturday                 66 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.46 % 
+Sunday                   42 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
 ```
 
 
@@ -50,11 +50,11 @@ Sunday                   41 commits          ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    20 hrs 20 mins      █████████████████░░░░░░░░   69.10 % 
-Python                   6 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   23.37 % 
-YAML                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
-Bash                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
-.env file                23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+Other                    20 hrs 6 mins       ███████████████████░░░░░░   75.48 % 
+Python                   4 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.27 % 
+YAML                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
+Bash                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+Markdown                 21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -79,7 +79,7 @@ HTML                     1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dougunduzii/dougunduzii/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 04:53:57 UTC
+ Last Updated on 20/12/2026 04:42:55 UTC
 <!--END_SECTION:waka-->
 
 </details>
