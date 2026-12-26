@@ -28,21 +28,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                91 commits          ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
-🌆 Daytime                210 commits         █████████████░░░░░░░░░░░░   51.72 % 
-🌃 Evening                82 commits          █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
-🌙 Night                  23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
+🌞 Morning                91 commits          ██████░░░░░░░░░░░░░░░░░░░   22.36 % 
+🌆 Daytime                211 commits         █████████████░░░░░░░░░░░░   51.84 % 
+🌃 Evening                82 commits          █████░░░░░░░░░░░░░░░░░░░░   20.15 % 
+🌙 Night                  23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
-Tuesday                  50 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
-Wednesday                54 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
-Thursday                 93 commits          ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
-Friday                   64 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-Saturday                 66 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
-Sunday                   42 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+Monday                   37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+Tuesday                  50 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
+Wednesday                54 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
+Thursday                 93 commits          ██████░░░░░░░░░░░░░░░░░░░   22.85 % 
+Friday                   64 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
+Saturday                 67 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.46 % 
+Sunday                   42 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
 ```
 
 
@@ -50,33 +50,33 @@ Sunday                   42 commits          ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    19 hrs 17 mins      █████████████████░░░░░░░░   66.08 % 
-Python                   6 hrs 32 mins       ██████░░░░░░░░░░░░░░░░░░░   22.38 % 
-JavaScript               1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
-Markdown                 31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-JSON                     19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Other                    17 hrs 9 mins       █████████████████░░░░░░░░   69.75 % 
+Python                   4 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
+JavaScript               1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
+Markdown                 22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+HTML                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 29 mins (25.65%)
+⏱ AI Coding Time: 6 hrs 10 mins (25.08%)
 
-✍️ 1,813 lines written by AI, 430 lines written by hand (80.83% AI-written)
+✍️ 1,358 lines written by AI, 343 lines written by hand (79.84% AI-written)
 
-🔤 6,317,135 Input Tokens, 568,174 Output Tokens
+🔤 2,566,510 Input Tokens, 487,969 Output Tokens
 
-💵 $115.33 Estimated AI Cost This Week
+💵 $100.59 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 49 AI Prompts
+🧠 17 AI Sessions, 33 AI Prompts
 
-GPT                      1,054 lines         █████████████████████████   100.00 % 
+GPT                      658 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 80.83% of written lines came from AI
-📝 Concise Prompter — average 378 characters per prompt
+🤖 AI-Driven — 79.84% of written lines came from AI
+📝 Concise Prompter — average 279 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 24.22% of changed lines were hand-edited
+🚀 High AI Trust — 26.34% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -95,7 +95,7 @@ HTML                     1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dougunduzii/dougunduzii/main/assets/bar_graph.png)
 
 
- Last Updated on 25/12/2026 05:41:15 UTC
+ Last Updated on 26/12/2026 05:35:48 UTC
 <!--END_SECTION:waka-->
 
 </details>
