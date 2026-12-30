@@ -7,9 +7,9 @@
  <details>
    
  <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-497%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-500%20hrs%2014%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-242%20hrs%2023%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-243%20hrs%2056%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -17,32 +17,32 @@
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 180 Contributions in the Year 2026
+> 🏆 75 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 13 Public Repositories 
+> 📜 9 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                91 commits          ██████░░░░░░░░░░░░░░░░░░░   22.20 % 
-🌆 Daytime                214 commits         █████████████░░░░░░░░░░░░   52.20 % 
-🌃 Evening                82 commits          █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-🌙 Night                  23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+🌞 Morning                91 commits          ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
+🌆 Daytime                215 commits         █████████████░░░░░░░░░░░░   52.31 % 
+🌃 Evening                82 commits          █████░░░░░░░░░░░░░░░░░░░░   19.95 % 
+🌙 Night                  23 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   38 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
-Tuesday                  51 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
-Wednesday                54 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.17 % 
-Thursday                 93 commits          ██████░░░░░░░░░░░░░░░░░░░   22.68 % 
-Friday                   64 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
-Saturday                 67 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.34 % 
-Sunday                   43 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
+Monday                   38 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
+Tuesday                  51 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
+Wednesday                55 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
+Thursday                 93 commits          ██████░░░░░░░░░░░░░░░░░░░   22.63 % 
+Friday                   64 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.57 % 
+Saturday                 67 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
+Sunday                   43 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
 ```
 
 
@@ -50,33 +50,33 @@ Sunday                   43 commits          ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    30 hrs 47 mins      ████████████████████░░░░░   81.59 % 
-Python                   5 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
-Markdown                 43 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
-Bash                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
-HTML                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Other                    36 hrs 16 mins      █████████████████████░░░░   83.73 % 
+Python                   3 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
+Markdown                 1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
+Bash                     46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+HTML                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 55 mins (7.76%)
+⏱ AI Coding Time: 1 hr 35 mins (3.66%)
 
-✍️ 802 lines written by AI, 1,105 lines written by hand (42.06% AI-written)
+✍️ 1,512 lines written by AI, 1,066 lines written by hand (58.65% AI-written)
 
-🔤 1,169,222 Input Tokens, 164,420 Output Tokens
+🔤 1,908,597 Input Tokens, 174,065 Output Tokens
 
-💵 $41.29 Estimated AI Cost This Week
+💵 $59.68 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 21 AI Prompts
+🧠 16 AI Sessions, 27 AI Prompts
 
-GPT                      88 lines            █████████████████████████   100.00 % 
+GPT                      1,514 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 42.06% of written lines came from AI
-📝 Concise Prompter — average 306 characters per prompt
+⚖️ Balanced with AI — 58.65% of written lines came from AI
+📝 Concise Prompter — average 305 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 66.88% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 57.61% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -95,7 +95,7 @@ HTML                     1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dougunduzii/dougunduzii/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 06:55:19 UTC
+ Last Updated on 30/12/2026 05:58:53 UTC
 <!--END_SECTION:waka-->
 
 </details>
